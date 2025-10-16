@@ -283,10 +283,10 @@ Contributions are welcome! Areas for enhancement:
 If you use this project in research, please cite:
 
 ```bibtex
-@project{disease_outbreak_2024,
+@project{disease_outbreak_2025,
   title={Disease Outbreak Prediction using Unsupervised Machine Learning},
   author={Your Name},
-  year={2024},
+  year={2025},
   url={https://github.com/japhar1/disease-outbreak-prediction},
   note={UN SDG 3 Implementation}
 }
@@ -305,7 +305,7 @@ MIT License - see LICENSE file for details
 
 ## Authors
 
-- Your Name (Developer)
+- dev_oroshi (Developer)
 - Course: AI Machine Learning (Week 2 Assignment)
 - Institution: PLP Academy
 
@@ -319,10 +319,10 @@ MIT License - see LICENSE file for details
 ## Contact
 
 For questions or collaboration:
-- Email: your.email@example.com
+- Email: -
 - GitHub Issues: [Create an issue](https://github.com/japhar1/disease-outbreak-prediction/issues)
 
 ---
 
-**Last Updated**: October 2024
+**Last Updated**: October 2025
 **Status**: Complete & Production-Ready
